@@ -32,6 +32,13 @@ Read the complete [Domepage User Guide](./docs/v2.0.0/en/Readme_User_guide.md).
 
 ---
 
+## AI & Extensibility (MCP)
+
+Domepage includes native AI integrations and extensibility features.  
+Read the full guide: [AI Integrations & Extensibility](./docs/v2.0.0/en/07_ai_integrations_and_extensibility.md).
+
+---
+
 ## Quick Start
 
 ### Windows
