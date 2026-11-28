@@ -20,7 +20,7 @@ This repository hosts the official standalone binaries (Single Executable Applic
 ---
 
 ## User Guide
-Read the complete [Domepage User Guide](./docs/v2.0.0/en/README_User_guide.md).
+Read the complete [Domepage User Guide](./docs/v2.0.0/en/Readme_User_guide.md).
 
 ---
 
