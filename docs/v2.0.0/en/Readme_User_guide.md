@@ -1,4 +1,4 @@
-# Refere# Reference Manual — Domepage
+# Reference Manual — Domepage
 
 Welcome to the official documentation for **Domepage** (v2.0.0), the collaborative platform for document authoring, structuring, and governance built on a *Filesystem-as-a-Database* architecture.
 
