@@ -43,6 +43,16 @@ xattr -d com.apple.quarantine domepage-macos-arm64
 ```
 (Replace arm64 with x64 if you are on an Intel Mac.)
 
+## Custom Configuration (Before First Launch)
+
+If you want to customize the default port (`4000`) or storage paths before starting Domepage for the very first time:
+
+1. Open a terminal in the folder containing your Domepage binary.
+2. Run the binary with the `--init` flag
+   This generates a template config.json file in the current directory and exits immediately — without starting the server or creating any orphan folders.
+3. Edit config.json in your preferred editor (for example, change the port from 4000 to 8080).
+4. Launch Domepage normally: your custom settings will be applied automatically.
+
 ## Support & Feedback
 Found a bug or have a feature request? Open an issue in the Issues tab.
 
