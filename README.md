@@ -1,3 +1,11 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/branding/Domepage_dark_theme.jpg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/branding/Domepage_light_theme.jpg">
+    <img alt="Domepage Logo" src="assets/branding/Domepage_light_theme.jpg" width="600">
+  </picture>
+</p>
+
 # Domepage — Official Releases
 
 **Domepage** is a sovereign, self-hosted Markdown workspace with real-time collaboration. Your files stay on your disk as plain `.md` files — zero vendor lock-in.
