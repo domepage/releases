@@ -11,9 +11,8 @@ This repository hosts the official standalone binaries (Single Executable Applic
 | Platform | Architecture | Binary |
 | :--- | :--- | :--- |
 | **Windows** | x64 | [domepage-win.exe](https://github.com/domepage/releases/releases/latest/download/domepage-win.exe) |
-| **Linux** | x64 | [domepage-linux-x64](https://github.com/domepage/releases/releases/latest/download/domepage-linux-x64) |
-| **macOS** | Apple Silicon (arm64) | [domepage-macos-arm64](https://github.com/domepage/releases/releases/latest/download/domepage-macos-arm64) |
-| **macOS** | Intel (x64) | [domepage-macos-x64](https://github.com/domepage/releases/releases/latest/download/domepage-macos-x64) |
+| **Linux** | x64 | [domepage-linux-x64](https://github.com/domepage/releases/releases/latest/download/domepage-linux) |
+| **macOS** | Intel (x64) | [domepage-macos-x64](https://github.com/domepage/releases/releases/latest/download/domepage-macos) |
 
 * **Checksums (SHA-256):** [SHA256SUMS.txt](https://github.com/domepage/releases/releases/latest/download/SHA256SUMS.txt)
 * **All versions & changelogs:** [Releases page](https://github.com/domepage/releases/releases)
