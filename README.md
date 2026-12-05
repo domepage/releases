@@ -23,8 +23,8 @@ This repository hosts the official standalone binaries (Single Executable Applic
 | Platform | Architecture | Binary |
 | :--- | :--- | :--- |
 | **Windows** | x64 | [domepage-win.exe](https://github.com/domepage/releases/releases/latest/download/domepage-win.exe) |
-| **Linux** | x64 | [domepage-linux-x64](https://github.com/domepage/releases/releases/latest/download/domepage-linux) |
-| **macOS** | Intel (x64) | [domepage-macos-x64](https://github.com/domepage/releases/releases/latest/download/domepage-macos) |
+| **Linux** | x64 | [domepage-linux](https://github.com/domepage/releases/releases/latest/download/domepage-linux) |
+| **macOS** | Intel (x64) | [domepage-macos](https://github.com/domepage/releases/releases/latest/download/domepage-macos) |
 
 * **Checksums (SHA-256):** [link](https://github.com/domepage/releases/releases/latest/)
 * **All versions & changelogs:** [Releases page](https://github.com/domepage/releases/releases)
@@ -54,14 +54,14 @@ Read the full guide: [AI Integrations & Extensibility](./docs/v2.0.0/en/07_ai_in
 
 ### Linux
 ```bash
-curl -LO [https://github.com/domepage/releases/releases/latest/download/domepage-linux-x64](https://github.com/domepage/releases/releases/latest/download/domepage-linux-x64)
+curl -LO https://github.com/domepage/releases/releases/latest/download/domepage-linux-x64
 chmod +x domepage-linux-x64
 ./domepage-linux-x64
 ```
 
 ### macOS
 ```bash
-curl -LO [https://github.com/domepage/releases/releases/latest/download/domepage-macos-arm64](https://github.com/domepage/releases/releases/latest/download/domepage-macos-arm64)
+curl -LO https://github.com/domepage/releases/releases/latest/download/domepage-macos-arm64
 chmod +x domepage-macos-arm64
 xattr -d com.apple.quarantine domepage-macos-arm64
 ```
