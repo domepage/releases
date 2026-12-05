@@ -22,7 +22,7 @@ This repository hosts the official standalone binaries (Single Executable Applic
 | **Linux** | x64 | [domepage-linux-x64](https://github.com/domepage/releases/releases/latest/download/domepage-linux) |
 | **macOS** | Intel (x64) | [domepage-macos-x64](https://github.com/domepage/releases/releases/latest/download/domepage-macos) |
 
-* **Checksums (SHA-256):** [](https://github.com/domepage/releases/releases/latest/download)
+* **Checksums (SHA-256):** [link](https://github.com/domepage/releases/releases/latest/)
 * **All versions & changelogs:** [Releases page](https://github.com/domepage/releases/releases)
 
 ---
