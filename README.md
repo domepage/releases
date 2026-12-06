@@ -7,6 +7,13 @@
 </p>
 
 # Domepage — Official Releases
+[![Release](https://img.shields.io/github/v/release/domepage/releases)](https://github.com/domepage/releases/releases/latest)
+![Platforms](https://img.shields.io/badge/platform-Linux%20%7C%20macOS%20%7C%20Windows-blue)
+![Deployment](https://img.shields.io/badge/deployment-Self--Hosted%20%7C%20Local--First-059669)
+![Dependencies](https://img.shields.io/badge/dependencies-Zero%20Runtime-0d9488)
+![Storage](https://img.shields.io/badge/storage-Plain%20Markdown%20(.md)-111827)
+![MCP](https://img.shields.io/badge/MCP-Ready-7c3aed)
+
 
 **Domepage** is a sovereign, self-hosted Markdown workspace with real-time collaboration. Your files stay on your disk as plain `.md` files — zero vendor lock-in.
 
