@@ -16,7 +16,7 @@ The screen is organized into **4 complementary zones**:
 4. **Right Inspector Panel:** Page outline, document tags, backlinks, inline comments, collaboration status, and version history.
 
 > [!TIP]
-> **Flexible workspace:**  
+> **Flexible workspace:**\
 > Freely resize the left and right side panels by dragging their borders (*Splitters*), or collapse them to enjoy 100% of the screen width.
 
 ---
@@ -26,7 +26,7 @@ The screen is organized into **4 complementary zones**:
 The TopBar gathers global actions accessible from any page:
 
 - **Domepage Logo:** Returns to the home view and refreshes the current context.
-- **Quick Create (`+`):** Instantly creates a new document, folder, or numbered ticket (when ticket types are configured).
+- **Quick Create (**`+`**):** Instantly creates a new document, folder, or numbered ticket (when ticket types are configured).
 - **Global Search Bar:** Runs instant full-text search (FTS5 index) across all documents you are authorized to access.
 - **Favorite Current Page (Star):** Adds or removes the active document from your personal favorites in one click.
 - **Watch Current Page (*Watcher*):** Subscribes or unsubscribes to the active document so you receive notifications when it is updated.
@@ -107,6 +107,8 @@ The Command Palette centralizes keyboard-driven navigation and business actions:
   - **Create a ticket:** Pick a configured ticket type and enter its title directly from the palette.
   - **Change current document status:** If the page is linked to a Mermaid workflow, trigger an allowed state transition without leaving the keyboard.
 
+![Universal Command Palette (Ctrl+K)](images/01_command_palette.png)
+
 ---
 
 ## 7. Personal Favorites
@@ -134,7 +136,7 @@ The **My Account** page centralizes your identity and technical access credentia
 - **Personal Access Tokens (PAT):** Generate, copy, and revoke personal tokens (`dmp_pat_*`) to authenticate your scripts, API integrations, or MCP clients without exposing your password.
 
 > [!IMPORTANT]
-> **PAT security:**  
+> **PAT security:**\
 > A personal access token is displayed only once upon creation. Store it in a secure secrets manager and revoke it immediately when it is no longer needed.
 
 ---
@@ -142,7 +144,7 @@ The **My Account** page centralizes your identity and technical access credentia
 ## Navigation Shortcuts Summary
 
 | Shortcut | Action |
-| :--- | :--- |
+| --- | --- |
 | `Ctrl + K` / `Cmd + K` | Open the Universal Command Palette |
 | `Alt + W` | Close the active tab |
 | `Alt + ←` / `Alt + →` | Navigate to the previous / next tab |
@@ -151,5 +153,5 @@ The **My Account** page centralizes your identity and technical access credentia
 ---
 
 > [!NOTE]
-> **Next step:**  
+> **Next step:**\
 > Head to [Chapter 2 — Editing, Rich Blocks & Productivity](02_editing_and_formatting.md) to master authoring, the Slash menu (`/`), live tables, diagrams, and time-based components.

@@ -19,6 +19,8 @@ Accessible from the TopBar, the Copilot lets you ask natural-language questions 
   - **Configurable external LLM providers:** Connect your local **Ollama** server, an enterprise GPU gateway, or an OpenAI-compatible API (Mistral, OpenAI, etc.) from the administration console, with **use-case routing** (semantic search, synthesis, diagrams, inline assistant).
 - **RBAC isolation:** The Copilot never indexes or cites a document from a private workspace that the signed-in user is not authorized to access.
 
+![AI Copilot (GraphRAG) Cited Response](images/07_AI_copilot.png)
+
 ### The Inline Editing Assistant (`/ai`)
 
 Directly inside the editor, type `/ai` to invoke AI within your writing context: draft an initial outline, summarize a section, rephrase a paragraph, or structure a list of key takeaways.
@@ -71,6 +73,8 @@ Synchronize Domepage in real time with your application ecosystem (**Slack**, **
 - **Automatic resilience:** A persistently failing webhook (10 consecutive failures) is automatically suspended to protect platform performance.
 - **Anti-SSRF protection (On-Premise):** Sensitive internal addresses are blocked by default; a dedicated allowlist lets you explicitly authorize trusted intranet hosts.
 
+![Outbound Webhooks Configuration](images/07_webhooks.png)
+
 ---
 
 ## 5. Extensions & Add-ons (`./addons/`)
@@ -85,4 +89,4 @@ Extend Domepage's capabilities through its external module architecture:
 
 > [!TIP]
 > **Back to table of contents:**\
-> Return to the [Reference Manual Table of Contents](README.md) to jump quickly to any chapter.
+> Return to the [Reference Manual Table of Contents](Readme_User_guide.md) to jump quickly to any chapter.

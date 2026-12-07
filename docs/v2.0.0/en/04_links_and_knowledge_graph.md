@@ -43,6 +43,8 @@ Backlinks instantly show **which pages across your organization reference the ac
 
 Backlinks are continuously recalculated from Markdown content and page properties, strictly respecting your access rights (RBAC).
 
+![Bidirectional Backlinks in the Right Inspector](images/04_backlinks.png)
+
 ---
 
 ## 4. The Knowledge Graph (Local & Global)
@@ -67,12 +69,14 @@ Domepage includes an interactive graph visualization engine to explore the struc
 - **Ghost note toggle:** Show or hide unresolved links in one click.
 - **Quick open:** Click any node to open the document directly in the editor, or press `Esc` to exit the graph view.
 
+![Interactive Knowledge Graph (Mind Map)](images/04_knowledge_graph.png)
+
 ---
 
 ## Best Practices Summary
 
 | Goal | Recommended Practice |
-| :--- | :--- |
+| --- | --- |
 | **Link two records or specifications** | Use the internal link insertion modal (relative paths) |
 | **Assess impact before an edit** | Check **Backlinks** in the Right Inspector |
 | **Identify missing pages** | Enable **Ghost Notes** in the Graph and click to create |
@@ -81,5 +85,5 @@ Domepage includes an interactive graph visualization engine to explore the struc
 ---
 
 > [!NOTE]
-> **Next step:**  
+> **Next step:**\
 > Continue to [Chapter 5 — Real-Time Collaboration, Discussions & Git Time Machine](05_collaboration_and_history.md) to explore CRDT co-authoring, subscriptions, comments, and visual Git history.

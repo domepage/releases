@@ -6,7 +6,7 @@
 
 ## 1. The Administration Console (`/admin`)
 
-Accessible to accounts holding the global **Administrator** role via the user menu or the Command Palette (`Ctrl+K` > *Administration Console*), the console is organized into **8 tabs**:
+Accessible to accounts holding the global **Administrator** role via the user menu or the Command Palette (`Ctrl+K` &gt; *Administration Console*), the console is organized into **8 tabs**:
 
 - **Overview:** Real-time system monitoring dashboard (document volumes, governance metrics, SQLite database, and service health).
 - **Users:** Account creation, global role management (`Admin`, `User`), password resets, and user deletion. The last login date is displayed to audit inactive accounts. A built-in safeguard prevents deleting or demoting the last active administrator.
@@ -16,6 +16,8 @@ Accessible to accounts holding the global **Administrator** role via the user me
 - **License Management:** Tracking of active license, quotas, and compliance status.
 - **Extensions & Modules:** Import, re-scan, and activation of external add-ons.
 - **Ticket Types:** Configuration of numbered sequences, target folders, templates, and associated workflows.
+
+![Administration Console Overview and System Monitoring](images/06_admin_overview.png)
 
 ---
 
@@ -34,7 +36,7 @@ Workspaces segment your documentation base by division, department, client, or s
 Within each workspace, permissions are controlled by local roles:
 
 | Local Role | Key Permissions | Typical Profile |
-| :--- | :--- | :--- |
+| --- | --- | --- |
 | **OWNER** | Full workspace administration: member and role management, renaming, ZIP export/import, and workspace deletion. | Team Lead, Project Manager |
 | **EDITOR** | Creation, real-time editing, moving and renaming of documents, tag management, comments, and workflow transitions. | Contributor, Writer |
 | **VIEWER** | Strict read-only access: the visual editor is locked and all network/WebSocket write attempts are rejected by the server. | Auditor, Observer, External Client |
@@ -43,11 +45,13 @@ Within each workspace, permissions are controlled by local roles:
 
 From the **Roles & Permissions** tab, administrators can create **custom roles** finely combining the exact permissions required by your internal security policy (including granular controls such as `doc.raw_edit`).
 
+![Workspace Roles & Permissions (RBAC Matrix)](images/06_admin_rbac_matrix.png)
+
 ---
 
 ## 4. Security Policy & SSL / HTTPS Encryption
 
-### Application hardening (System Settings > Security & Sessions)
+### Application hardening (System Settings &gt; Security & Sessions)
 
 - **Idle session expiration (*Idle Timeout*):** Automatic sign-out after a configurable period of inactivity (15 min to 4 h, or disabled), preceded by a warning dialog allowing the user to extend their session.
 - **Token lifetime (JWT):** Configurable from 4 hours to 30 days depending on your security requirements.
@@ -86,9 +90,9 @@ Track the health of your instance in real time:
 
 ## 6. Backup, Export & Secure Import
 
-- **Single-page export (`.md`):** Download any page as pure Markdown.
-- **Workspace export (`.zip`):** Export an entire workspace including folder hierarchy, metadata, and `.images/`.
-- **Archive import (`.zip`):** Reserved for administrators and workspace `OWNER`s. The server inspects every entry on the fly, blocks path traversal attempts (*anti-Zip-Slip protection*), filters allowed extensions, and automatically organizes media files.
+- **Single-page export (**`.md`**):** Download any page as pure Markdown.
+- **Workspace export (**`.zip`**):** Export an entire workspace including folder hierarchy, metadata, and `.images/`.
+- **Archive import (**`.zip`**):** Reserved for administrators and workspace `OWNER`s. The server inspects every entry on the fly, blocks path traversal attempts (*anti-Zip-Slip protection*), filters allowed extensions, and automatically organizes media files.
 - **Infrastructure backups:** Thanks to the *Filesystem-as-a-Database* architecture, your `.md` documents and `server_data/` directory can be backed up using your standard operations tools (`rsync`, SAN/ZFS snapshots, encrypted backups).
 
 ---
@@ -105,12 +109,12 @@ Domepage offers a **Free Edition (T0)** as well as **Enterprise** editions scale
 ### Dual distribution model
 
 | Mode | Target | Key Benefits |
-| :--- | :--- | :--- |
+| --- | --- | --- |
 | **Single Binary SEA** | On-Premise, dedicated servers, standalone workstations (Linux, Windows, macOS) | Single self-contained executable; no Node.js or Docker installation required |
 | **All-In-One Docker Image** | Private cloud, Kubernetes, Docker Compose | Single non-root container serving frontend and backend on one port, with host-mounted volumes |
 
 ---
 
 > [!NOTE]
-> **Next step:**  
+> **Next step:**\
 > Continue to [Chapter 7 — Artificial Intelligence, MCP Server, API & Extensions](07_ai_integrations_and_extensibility.md) to enable the AI Copilot, connect external agents via MCP, and extend the platform.

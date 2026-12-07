@@ -55,7 +55,7 @@ Ideal for recording approvals, steering committee decisions, or architecture rev
 
 - Type `/discussion` to insert a **Discussion thread** in the page footer.
 - In the **visual (WYSIWYG)** editor, every added entry is **timestamped, signed, and locked** (non-editable and non-deletable), forming an *Audit Trail* directly embedded in the Markdown file.
-- **Enforcing immutability in Raw mode via RBAC:** Because the content remains standard Markdown on disk, you can revoke the **`doc.raw_edit`** (*Edit in Raw Markdown*) permission from a role in the **Roles & Permissions** matrix (`/admin`) to prevent any alteration of the thread via Raw mode.
+- **Enforcing immutability in Raw mode via RBAC:** Because the content remains standard Markdown on disk, you can revoke the `doc.raw_edit` (*Edit in Raw Markdown*) permission from a role in the **Roles & Permissions** matrix (`/admin`) to prevent any alteration of the thread via Raw mode.
 
 ---
 
@@ -89,12 +89,14 @@ Beyond automatic commits triggered by workflow transitions and renames, you can 
 2. Select a version to open the side-by-side **Visual Diff Viewer**: additions appear in **green** and deletions in **red**.
 3. Click **Restore** to immediately roll back to that revision; the update is instantly propagated to disk and to the editors of all connected users.
 
+![Git Time Machine Visual Diff Viewer](images/05_time_machine_diff.png)
+
 ---
 
 ## Which Collaboration Tool Should You Choose?
 
 | Need | Recommended Tool | Location |
-| :--- | :--- | :--- |
+| --- | --- | --- |
 | **Ask a colleague for input** | `@user` mention | Document body, task, or comment |
 | **Stay informed of page changes** | Subscription (*Watch*) | TopBar / Notifications |
 | **Discuss wording to revise** | Inline Comment | Right Inspector panel |
@@ -104,5 +106,5 @@ Beyond automatic commits triggered by workflow transitions and renames, you can 
 ---
 
 > [!NOTE]
-> **Next step:**  
+> **Next step:**\
 > Continue to [Chapter 6 — Administration, Workspaces, Security & Monitoring](06_administration_and_permissions.md) to configure users, RBAC permissions, HTTPS encryption, and platform monitoring.

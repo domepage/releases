@@ -32,11 +32,12 @@ stateDiagram-v2
 
 ### Linking and driving a workflow
 
-1. Create or edit your state diagrams from the workflow manager (`Ctrl+K` > *Manage Status Workflows*).
+1. Create or edit your state diagrams from the workflow manager (`Ctrl+K` &gt; *Manage Status Workflows*).
 2. In your `Page Properties` block, attach the desired workflow.
 3. The status field becomes an **interactive control** offering only transitions permitted from the current state.
 
 On every state transition:
+
 - The Mermaid graph is validated server-side.
 - The Markdown file and indexes are updated atomically.
 - An **audit Git commit** is recorded automatically and document watchers are notified.
@@ -49,14 +50,14 @@ For teams managing requests, incidents, decisions, or numbered records, Domepage
 
 - **Generic configuration:** In the administration console, freely define your ticket types (business prefix, target folder, associated Markdown template, workflow, and status property).
 - **Atomic collision-free numbering:** Every new ticket receives a unique sequential number guaranteed by SQLite, automatically skipping any number already present on disk.
-- **Quick creation:** Create a ticket in an instant from the TopBar or directly via the Command Palette (`Ctrl+K` > *Create a ticket...*).
+- **Quick creation:** Create a ticket in an instant from the TopBar or directly via the Command Palette (`Ctrl+K` &gt; *Create a ticket...*).
 
 ### Dynamic variables in ticket templates
 
 Inside the Markdown template associated with a ticket type, you can insert the following variables; they are automatically replaced upon creation:
 
 | Variable | Value injected on creation |
-| :--- | :--- |
+| --- | --- |
 | `{{ID}}` | Automatically generated sequential identifier (e.g. `INC-042`) |
 | `{{TITLE}}` | Title entered when creating the ticket |
 | `{{DATE}}` | Creation date in `YYYY-MM-DD` format |
@@ -87,6 +88,8 @@ Visually manage your workflows directly from your Markdown files:
 - **Terminal state retention:** Prevent clutter in the final column with a configurable retention window (*0 days*, *7 days*, *14 days*, *30 days*, or *unlimited*).
 - **Live updates:** The Kanban board refreshes automatically whenever an underlying record changes state.
 
+![Interactive Kanban Board in Dark Theme](images/kanban_dark_theme.png)
+
 ---
 
 ## 6. Collaborative Tasks & Tasks Report (`Tasks Report`)
@@ -94,7 +97,7 @@ Visually manage your workflows directly from your Markdown files:
 Beyond full records, Domepage extracts and aggregates **Markdown task lists** (`- [ ]`) written inside your meeting notes and project pages:
 
 - **Native enrichment:** Assign an owner with an `@user` mention and set a due date using date pills (`//` → `📅 YYYY-MM-DD`). Any task with a date is automatically added to the **Calendar**.
-- **Tasks Report (`/tasks`):** Insert an interactive view (**List** or **Kanban** layout) consolidating tasks from the current document or an entire workspace.
+- **Tasks Report (**`/tasks`**):** Insert an interactive view (**List** or **Kanban** layout) consolidating tasks from the current document or an entire workspace.
 - **Direct tracking:** Filter by status (*All*, *To Do*, *Completed*), owner, or keyword, check/uncheck tasks, update due dates, or jump to the source page in one click.
 
 ---
@@ -106,6 +109,8 @@ To schedule milestones and dependencies over time, any **Calendar** block (`/cal
 - **Time scales:** Switch between **Day**, **Week**, and **Month** views, with a quick jump to **Today**.
 - **Progress tracking:** View sub-task completion (`completed / total` and percentage) as well as the assignee (`@user`) directly on each bar and its tooltip.
 - **Dependencies & navigation:** Dependency links between items are rendered as arrows on the timeline, and clicking any bar opens the source document directly.
+
+![Dynamic Calendar and Gantt Timeline](images/03_calendar_gantt.png)
 
 ---
 
@@ -138,5 +143,5 @@ retention: 7d
 ---
 
 > [!NOTE]
-> **Next step:**  
+> **Next step:**\
 > Continue to [Chapter 4 — Link Network, Backlinks & Knowledge Graph](04_links_and_knowledge_graph.md) to interconnect your documents and explore their interactive map.

@@ -12,7 +12,7 @@ Two editing modes are available and can be toggled at any time from the toolbar:
 - **Raw Markdown Mode:** Direct view of the source Markdown text to inspect structure, perform technical copy-paste, or check a metadata block.
 
 > [!NOTE]
-> **Permission enforcement:**  
+> **Permission enforcement:**\
 > When you open a document in a workspace where your role is `VIEWER`, a status banner indicates read-only mode and all editing controls are automatically locked.
 
 ---
@@ -22,7 +22,7 @@ Two editing modes are available and can be toggled at any time from the toolbar:
 Type `/` on an empty line (or after a space) to open the floating insertion menu without leaving the keyboard. You can then **type the first letters of a command directly** (e.g. `/tab`, `/merm`, `/kan`, `/ai`) to filter the list in real time and immediately surface the item you want. Commands are organized by thematic category:
 
 | Category | Available Blocks & Commands |
-| :--- | :--- |
+| --- | --- |
 | **AI Assistance** | AI Assistant (`/ai`) to draft, rephrase, or transform content |
 | **Headings & Structure** | Heading 1, Heading 2, Heading 3 |
 | **Lists** | Bullet list, Numbered list, Interactive task checklist |
@@ -34,6 +34,8 @@ Type `/` on an empty line (or after a space) to open the floating insertion menu
 | **Extensions & Add-ons** | Blocks provided by extensions enabled on your instance |
 
 Use `↑` / `↓` to browse the list, `Enter` to insert, and `Esc` to cancel.
+
+![Slash Contextual Menu (/)](images/02_slash_menu.png)
 
 ---
 
@@ -113,7 +115,7 @@ Ideal for visualizing project milestones, releases, tasks, or time off directly 
 
 - Insert the block via `/calendar` or the *Insert* menu.
 - Navigate month by month and click any day to add or edit an event (title, date range, color, and description).
-- **Dynamic data feeds:** You can link a **Page Properties table** to the calendar to automatically project dated records, and **any task with a date (`📅 YYYY-MM-DD`) is automatically added to it**.
+- **Dynamic data feeds:** You can link a **Page Properties table** to the calendar to automatically project dated records, and **any task with a date (**`📅 YYYY-MM-DD`**) is automatically added to it**.
 
 Contents of a `calendar` code block:
 
@@ -152,6 +154,8 @@ Insert flowcharts, sequence diagrams, state diagrams, or architecture schemas vi
 - The editor opens in **Split-View**: source code on the left, live vector preview on the right.
 - Built-in syntax assistance provides ready-to-use templates.
 
+![Mermaid Split-View Diagram Editor](images/02_mermaid_view.png)
+
 ### KaTeX (LaTeX) formulas
 
 - **Inline:** Wrap an expression in single dollar signs (e.g. `$E = mc^2$`).
@@ -163,7 +167,7 @@ Insert flowcharts, sequence diagrams, state diagrams, or architecture schemas vi
 
 Media insertion is seamlessly integrated into your writing flow:
 
-- **Direct copy-paste (`Ctrl+V` / `Cmd+V`):** Paste a screenshot from your clipboard; the file is automatically uploaded and referenced at your cursor.
+- **Direct copy-paste (**`Ctrl+V` **/** `Cmd+V`**):** Paste a screenshot from your clipboard; the file is automatically uploaded and referenced at your cursor.
 - **Drag & Drop:** Drop an image file (`.png`, `.jpg`, `.jpeg`, `.gif`, `.svg`, `.webp`) directly onto the page.
 - **Image gallery:** Open the image picker from the toolbar to reuse an image already stored in the workspace or delete an obsolete one.
 - **Shared storage:** Media files are saved in the workspace's hidden `.images/` folder and referenced via portable relative paths.
@@ -174,7 +178,7 @@ Media insertion is seamlessly integrated into your writing flow:
 
 Standardize meeting notes, specifications, incident reports, or procedures using templates:
 
-- Templates are stored as Markdown files in `.templates/` and managed from the visual template manager (accessible via `Ctrl+K` > *Open Document Templates*).
+- Templates are stored as Markdown files in `.templates/` and managed from the visual template manager (accessible via `Ctrl+K` &gt; *Open Document Templates*).
 - When creating a new document or ticket, select a template to instantly pre-populate the structure, callouts, and page properties.
 
 ---
@@ -182,7 +186,7 @@ Standardize meeting notes, specifications, incident reports, or procedures using
 ## Key Editing Shortcuts
 
 | Shortcut | Action |
-| :--- | :--- |
+| --- | --- |
 | `Ctrl + B` / `Cmd + B` | Bold |
 | `Ctrl + I` / `Cmd + I` | Italic |
 | `/` | Open the contextual block insertion menu |
@@ -194,5 +198,5 @@ Standardize meeting notes, specifications, incident reports, or procedures using
 ---
 
 > [!NOTE]
-> **Next step:**  
+> **Next step:**\
 > Continue to [Chapter 3 — Metadata, Workflows, Tickets, Kanban & Tasks](03_metadata_and_reports.md) to turn your documents into a full operational management system.

@@ -4,6 +4,8 @@
 >
 > Thanks to its **Filesystem-as-a-Database** architecture, Domepage delivers a real-time web experience directly backed by genuine standard Markdown (`.md`) files stored on your own infrastructure.
 
+![Real-time collaborative editing with live cursors and Mermaid diagram](images/collaboration_light_theme.png)
+
 ---
 
 ## Bridging Business and Technical Teams
@@ -45,7 +47,7 @@ Domepage turns your documents into a true project tracking and governance system
 
 Leverage your knowledge capital while keeping full control over data confidentiality:
 
-- **AI Copilot (GraphRAG) & `/ai` Assistant:** Query your knowledge base with clickable source citations or generate content directly in the editor, choosing between the deterministic engine, embedded local models, or your own LLM providers (Ollama, OpenAI-compatible APIs).
+- **AI Copilot (GraphRAG) &** `/ai` **Assistant:** Query your knowledge base with clickable source citations or generate content directly in the editor, choosing between the deterministic engine, embedded local models, or your own LLM providers (Ollama, OpenAI-compatible APIs).
 - **Native MCP Server, OpenAPI, Webhooks & Add-ons:** Connect your AI agents (Claude Desktop, Cursor, Windsurf, Copilot, Antigravity), automate processes via REST API or HMAC SHA-256 Webhooks, and extend the editor with dedicated modules.
 
 ### 5. Enterprise Governance & Industrial Deployment
@@ -60,8 +62,8 @@ Built for demanding environments, On-Premise or in private cloud:
 ## Reference Comparison Table
 
 | Key Criteria | Proprietary Cloud Wikis (Confluence, Notion) | Local Editors (Obsidian, VS Code) | Domepage |
-| :--- | :--- | :--- | :--- |
-| **Data sovereignty** | Third-party cloud hosting, captive internal format | Local files isolated on each workstation | **`.md` files on your infrastructure, complete control** |
+| --- | --- | --- | --- |
+| **Data sovereignty** | Third-party cloud hosting, captive internal format | Local files isolated on each workstation | `.md` **files on your infrastructure, complete control** |
 | **Real-time collaboration** | Co-authoring tied to costly cloud licenses | Not designed for multi-user web co-authoring | **Instant, conflict-free web CRDT co-authoring** |
 | **Accessibility for business teams** | Accessible web interface | Geared toward technical profiles | **Intuitive WYSIWYG interface for 100% of teams** |
 | **Operational management** | Paid add-ons or separate tools | Reliant on multiple third-party plugins | **Native Workflows, Tickets, Kanban, Tasks, Gantt & Graph** |
@@ -72,5 +74,5 @@ Built for demanding environments, On-Premise or in private cloud:
 ---
 
 > [!TIP]
-> **Get started with the platform:**  
+> **Get started with the platform:**\
 > Continue to [Chapter 1 — Getting Started, Navigation & Tabs](01_getting_started.md) to explore the interface, manage your documents, and master navigation shortcuts.
