@@ -8,7 +8,7 @@
 
 # Domepage — Official Releases
 [![Release](https://img.shields.io/github/v/release/domepage/releases)](https://github.com/domepage/releases/releases/latest)
-![Platforms](https://img.shields.io/badge/platform-Linux%20%7C%20macOS%20%7C%20Windows-blue)
+![Platforms](https://img.shields.io/badge/platform-Linux%20%7C%20macOS%20%7C%20Windows%20%7C%20Docker-blue)
 ![Deployment](https://img.shields.io/badge/deployment-Self--Hosted%20%7C%20Local--First-059669)
 ![Dependencies](https://img.shields.io/badge/dependencies-Zero%20Runtime-0d9488)
 ![Storage](https://img.shields.io/badge/storage-Plain%20Markdown%20(.md)-111827)
@@ -17,7 +17,7 @@
 
 **Domepage** is a sovereign, self-hosted Markdown workspace with real-time collaboration. Your files stay on your disk as plain `.md` files — zero vendor lock-in.
 
-This repository hosts the official standalone binaries (Single Executable Applications) and installation instructions.
+This repository hosts the official standalone binaries (Single Executable Applications), Docker Compose deployment file, and installation instructions.
 
 | Real-Time Collaborative Editing (Light) | Dynamic Kanban from Flat `.md` Files (Dark) |
 | :---: | :---: |
@@ -27,13 +27,14 @@ This repository hosts the official standalone binaries (Single Executable Applic
 
 ## Download (Latest Version)
 
-| Platform | Architecture | Binary |
+| Platform | Architecture | Artifact |
 | :--- | :--- | :--- |
+| **Docker (GHCR)** | `linux/amd64` | [`ghcr.io/domepage/domepage:latest`](https://github.com/orgs/domepage/packages/container/package/domepage) · [docker-compose.yml](https://github.com/domepage/releases/releases/latest/download/docker-compose.yml) |
 | **Windows** | x64 | [domepage-win.exe](https://github.com/domepage/releases/releases/latest/download/domepage-win.exe) |
 | **Linux** | x64 | [domepage-linux](https://github.com/domepage/releases/releases/latest/download/domepage-linux) |
 | **macOS** | Intel (x64) | [domepage-macos](https://github.com/domepage/releases/releases/latest/download/domepage-macos) |
 
-* **Checksums (SHA-256):** [link](https://github.com/domepage/releases/releases/latest/)
+* **Checksums (SHA-256):** [Latest release assets](https://github.com/domepage/releases/releases/latest/)
 * **All versions & changelogs:** [Releases page](https://github.com/domepage/releases/releases)
 
 ---
@@ -52,39 +53,55 @@ Read the full guide: [AI Integrations & Extensibility](./docs/v2.0.0/en/07_ai_in
 
 ## Quick Start
 
+### Docker (Recommended for Servers — Zero-Config)
+
+**One-liner (`docker run`):**
+```bash
+docker run -d --name domepage -p 4000:4000 \
+  -v ./docs:/docs \
+  -v ./domepage_data:/data \
+  ghcr.io/domepage/domepage:latest
+```
+
+**Or with Docker Compose:**
+```bash
+curl -fsSLO https://github.com/domepage/releases/releases/latest/download/docker-compose.yml
+docker compose up -d
+```
+
+Then open your browser at `http://localhost:4000` to create your administrator account (no `.env` file required).
+
 ### Windows
-1. Download `domepage-win-x64.exe` into a dedicated folder.
-2. Double-click the executable (or run `.\domepage-win-x64.exe` from PowerShell).
+1. Download `domepage-win.exe` into a dedicated folder.
+2. Double-click the executable (or run `.\domepage-win.exe` from PowerShell).
 3. Open your browser at `http://localhost:4000` to complete the initial setup.
 
 > **Note:** On first launch, Windows SmartScreen may display a warning for unsigned binaries. Click **More info** → **Run anyway**.
 
 ### Linux
 ```bash
-curl -LO https://github.com/domepage/releases/releases/latest/download/domepage-linux-x64
-chmod +x domepage-linux-x64
-./domepage-linux-x64
+curl -LO https://github.com/domepage/releases/releases/latest/download/domepage-linux
+chmod +x domepage-linux
+./domepage-linux
 ```
 
 ### macOS
 ```bash
-curl -LO https://github.com/domepage/releases/releases/latest/download/domepage-macos-arm64
-chmod +x domepage-macos-arm64
-xattr -d com.apple.quarantine domepage-macos-arm64
+curl -LO https://github.com/domepage/releases/releases/latest/download/domepage-macos
+chmod +x domepage-macos
+xattr -d com.apple.quarantine domepage-macos
+./domepage-macos
 ```
-(Replace arm64 with x64 if you are on an Intel Mac.)
 
 ## Custom Configuration (Before First Launch)
 
 If you want to customize the default port (`4000`) or storage paths before starting Domepage for the very first time:
 
 1. Open a terminal in the folder containing your Domepage binary.
-2. Run the binary with the `--init` flag
-   This generates a template config.json file in the current directory and exits immediately — without starting the server or creating any orphan folders.
-3. Edit config.json in your preferred editor (for example, change the port from 4000 to 8080).
+2. Run the binary with the `--init` flag.
+   This generates a template `config.json` file in the current directory and exits immediately — without starting the server or creating any orphan folders.
+3. Edit `config.json` in your preferred editor (for example, change the port from `4000` to `8080`).
 4. Launch Domepage normally: your custom settings will be applied automatically.
 
 ## Support & Feedback
 Found a bug or have a feature request? Open an issue in the Issues tab.
-
-
