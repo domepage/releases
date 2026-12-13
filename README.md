@@ -9,7 +9,7 @@
 <h3 align="center">The Sovereign Collaborative Workspace Built on Plain Markdown Files</h3>
 
 <p align="center">
-  Real-time CRDT co-authoring, Mermaid-governed Kanban workflows, Knowledge Graph, Git Time Machine, and Native MCP Server.<br>
+  Real-time collaborative editing, Kanban workflows, Knowledge Graph, Git version history, and Native MCP Server.<br>
   <strong>100% self-hosted in a single binary or Docker container. Zero external database. Zero vendor lock-in.</strong>
 </p>
 
