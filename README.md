@@ -19,10 +19,20 @@
 
 This repository hosts the official standalone binaries (Single Executable Applications), Docker Compose deployment file, and installation instructions.
 
+<p align="center">
+  <img alt="Domepage Product Tour — Real-Time CRDT Collaboration, Command Palette, Dynamic Kanban & Git Time Machine" src="assets/demo/domepage_demo.gif" width="100%">
+</p>
+
+<details>
+<summary><strong>View High-Resolution Static Screenshots (Light &amp; Dark Themes)</strong></summary>
+<br>
+
 | Real-Time Collaborative Editing (Light) | Dynamic Kanban from Flat `.md` Files (Dark) |
 | :---: | :---: |
 | ![Collaborative Editing](docs/v2.0.0/en/images/collaboration_light_theme.png) | ![Dynamic Kanban Board](docs/v2.0.0/en/images/kanban_dark_theme.png) |
 | *Live multi-user cursors, embedded architecture diagrams & outline* | *Real-time Kanban views generated directly from local Markdown files* |
+
+</details>
 ---
 
 ## Download (Latest Version)
