@@ -9,7 +9,7 @@
 <h3 align="center">The Sovereign Collaborative Workspace Built on Plain Markdown Files</h3>
 
 <p align="center">
-  Real-time CRDT co-authoring, Mermaid-governed Kanban workflows, Knowledge Graph, Git Time Machine, and Native MCP Server —<br>
+  Real-time CRDT co-authoring, Mermaid-governed Kanban workflows, Knowledge Graph, Git Time Machine, and Native MCP Server.<br>
   <strong>100% self-hosted in a single binary or Docker container. Zero external database. Zero vendor lock-in.</strong>
 </p>
 
@@ -39,7 +39,7 @@
 </p>
 
 <details>
-<summary><strong>📸 View High-Resolution Feature Screenshots (Light &amp; Dark Themes)</strong></summary>
+<summary><strong>View High-Resolution Feature Screenshots (Light &amp; Dark Themes)</strong></summary>
 <br>
 
 | Real-Time CRDT Co-Authoring & Diagrams (Light) | Mermaid-Governed Kanban from Flat `.md` Files (Dark) |
@@ -58,7 +58,7 @@
 
 ## Quick Start (30 Seconds)
 
-### Docker (Recommended for Servers — Zero Configuration Required)
+### Docker (Recommended for Servers)
 
 Launch Domepage in a single command. No `.env` file, external Postgres, or Redis container needed:
 
@@ -79,7 +79,7 @@ docker compose up -d
 Open **`http://localhost:4000`** to create your initial administrator account (`/setup`). Your Markdown files live directly as plain `.md` files inside `./docs` on your host disk.
 
 <details>
-<summary><strong>🖥️ Standalone Single-Binary Quick Start (Linux · Windows · macOS — No Docker or Node.js Required)</strong></summary>
+<summary><strong>Standalone Single-Binary Quick Start (Linux, Windows, macOS)</strong></summary>
 <br>
 
 #### Linux (x64)
@@ -118,13 +118,13 @@ Edit `config.json`, then start Domepage normally.
 
 Most organizations are forced to choose between **cloud-hosted team wikis** that trap knowledge inside proprietary databases and **desktop Markdown editors** that non-technical teams struggle to adopt collaboratively. **Domepage bridges both worlds:**
 
-- 🗂️ **Filesystem-as-a-Database (Zero Lock-In)** — Every page and ticket is a standard `.md` file on your disk. Edit from the web UI, your favorite IDE, Git workflows, or automation scripts: bidirectional file watching keeps everything synchronized in real time.
-- ⚡ **Conflict-Free Real-Time Collaboration (CRDT) & Read/Edit Lazy Mode** — Co-author documents simultaneously with live presence cursors, inline & sidebar comment threads, `@mentions`, and instant auto-save.
-- 📋 **Agile Workflows, Kanban, Reports & Gantt** — Define state machines visually with standard **Mermaid `stateDiagram-v2`** diagrams. Automatically aggregate `.md` tickets into interactive **Kanban boards**, **Property Reports**, **Calendar/Gantt timelines**, and distributed **`@user` task lists**.
-- 🕰️ **Built-In Git Time Machine** — Every workflow transition and milestone creates an immutable Git audit commit. Compare revisions line-by-line in the visual **Diff Viewer** and restore any version in one click.
-- 🕸️ **Instant Command Palette (`⌘K`) & Knowledge Graph** — Sub-millisecond SQLite FTS5 full-text search, keyboard-first actions, automatic backlinks, broken-link detection, and interactive D3 force-directed graph visualization.
-- 🤖 **Sovereign AI Copilot & Native MCP Server** — Built-in **Model Context Protocol (MCP)** server so Claude Desktop, Cursor, Windsurf, GitHub Copilot, or Antigravity can search, read, author, and transition documents within strict RBAC boundaries — plus local/BYO-LLM GraphRAG, 160+ OpenAPI REST endpoints (`/api/docs`), and HMAC-signed Webhooks.
-- 🔒 **Enterprise Governance & Offline Privacy** — Public and private workspaces, granular custom RBAC roles, Personal Access Tokens (`dmp_pat_*`), built-in HTTPS/TLS, and **zero outbound telemetry**.
+- **Filesystem-as-a-Database (Zero Lock-In):** Every page and ticket is a standard `.md` file on your disk. Edit from the web UI, your favorite IDE, Git workflows, or automation scripts; bidirectional file watching keeps everything synchronized in real time.
+- **Conflict-Free Real-Time Collaboration (CRDT):** Co-author documents simultaneously with live presence cursors, inline and sidebar comment threads, `@mentions`, read/edit lazy mode, and instant auto-save.
+- **Agile Workflows, Kanban, Reports & Gantt:** Define state machines visually with standard **Mermaid `stateDiagram-v2`** diagrams. Automatically aggregate `.md` tickets into interactive **Kanban boards**, **Property Reports**, **Calendar/Gantt timelines**, and distributed **`@user` task lists**.
+- **Built-In Git Time Machine:** Every workflow transition and milestone creates an immutable Git audit commit. Compare revisions line-by-line in the visual **Diff Viewer** and restore any version in one click.
+- **Instant Command Palette (`Ctrl+K` / `Cmd+K`) & Knowledge Graph:** Sub-millisecond SQLite FTS5 full-text search, keyboard-first actions, automatic backlinks, broken-link detection, and interactive D3 force-directed graph visualization.
+- **Sovereign AI Copilot & Native MCP Server:** Built-in **Model Context Protocol (MCP)** server so Claude Desktop, Cursor, Windsurf, GitHub Copilot, or Antigravity can search, read, author, and transition documents within strict RBAC boundaries, alongside local or BYO-LLM GraphRAG, 160+ OpenAPI REST endpoints (`/api/docs`), and HMAC-signed Webhooks.
+- **Enterprise Governance & Offline Privacy:** Public and private workspaces, granular custom RBAC roles, Personal Access Tokens (`dmp_pat_*`), built-in HTTPS/TLS, and **zero outbound telemetry**.
 
 ---
 
@@ -158,8 +158,8 @@ Most organizations are forced to choose between **cloud-hosted team wikis** that
 
 ## Editions & Licensing
 
-- **Solo Edition — Free Forever (1 Active User):** Enjoy **100% of Domepage features with no page limit, no workspace limit, no time limit, and no registration required**. Ideal for personal knowledge bases, solo founders, consultants, and local AI-assisted documentation.
-- **Team & Enterprise Editions (2+ Collaborators):** Includes a built-in evaluation grace period when adding team members, followed by offline cryptographically signed license keys (Ed25519 — **100% air-gap compatible, zero phone-home telemetry**). Even if a team license expires, your workspace gracefully enters read-only mode and every single `.md` file remains untouched in plain text on your disk.
+- **Solo Edition (Free Forever, 1 Active User):** Full access to Domepage features with no page limit, no workspace limit, no time limit, and no registration required. Ideal for personal knowledge bases, solo founders, consultants, and local AI-assisted documentation.
+- **Team & Enterprise Editions (2+ Collaborators):** Includes a built-in evaluation grace period when adding team members, followed by offline cryptographically signed license keys (Ed25519, **100% air-gap compatible, zero phone-home telemetry**). Even if a team license expires, your workspace gracefully enters read-only mode and every `.md` file remains untouched in plain text on your disk.
 
 ---
 
@@ -167,8 +167,8 @@ Most organizations are forced to choose between **cloud-hosted team wikis** that
 
 Explore the complete [Domepage User Guide](./docs/v2.0.0/en/Readme_User_guide.md):
 
-1. [Why Choose Domepage? — Architecture & Core Pillars](./docs/v2.0.0/en/00_why_domepage.md)
-2. [Getting Started, Navigation, Command Palette (`⌘K`) & Tabs](./docs/v2.0.0/en/01_getting_started.md)
+1. [Why Choose Domepage? Architecture & Core Pillars](./docs/v2.0.0/en/00_why_domepage.md)
+2. [Getting Started, Navigation, Command Palette & Tabs](./docs/v2.0.0/en/01_getting_started.md)
 3. [Rich Editing, Slash Menu (`/`), Tables, Mermaid & KaTeX](./docs/v2.0.0/en/02_editing_and_formatting.md)
 4. [Structured Properties, Mermaid Workflows, Kanban & Calendar/Gantt](./docs/v2.0.0/en/03_metadata_and_reports.md)
 5. [Bidirectional Backlinks & Interactive Knowledge Graph](./docs/v2.0.0/en/04_links_and_knowledge_graph.md)

@@ -6,8 +6,8 @@ Security updates are delivered in the latest minor release track available on [G
 
 | Version | Supported |
 | :--- | :---: |
-| `2.3.x` (Latest) | ✅ |
-| `< 2.3.0` | ❌ |
+| `2.3.x` (Latest) | Supported |
+| `< 2.3.0` | End of life |
 
 ## Security Architecture Highlights
 
