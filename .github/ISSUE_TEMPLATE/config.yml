@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: "📖 Domepage User Guide & Documentation"
+    url: "https://github.com/domepage/releases/blob/main/docs/v2.0.0/en/Readme_User_guide.md"
+    about: "Browse setup instructions, Slash commands, Mermaid Kanban workflows, and MCP configuration."

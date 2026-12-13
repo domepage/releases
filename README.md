@@ -2,70 +2,66 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/branding/Domepage_dark_theme.jpg">
     <source media="(prefers-color-scheme: light)" srcset="assets/branding/Domepage_light_theme.jpg">
-    <img alt="Domepage Logo" src="assets/branding/Domepage_light_theme.jpg" width="600">
+    <img alt="Domepage — Sovereign Collaborative Markdown Workspace" src="assets/branding/Domepage_light_theme.jpg" width="560">
   </picture>
 </p>
 
-# Domepage — Official Releases
-[![Release](https://img.shields.io/github/v/release/domepage/releases)](https://github.com/domepage/releases/releases/latest)
-![Platforms](https://img.shields.io/badge/platform-Linux%20%7C%20macOS%20%7C%20Windows%20%7C%20Docker-blue)
-![Deployment](https://img.shields.io/badge/deployment-Self--Hosted%20%7C%20Local--First-059669)
-![Dependencies](https://img.shields.io/badge/dependencies-Zero%20Runtime-0d9488)
-![Storage](https://img.shields.io/badge/storage-Plain%20Markdown%20(.md)-111827)
-![MCP](https://img.shields.io/badge/MCP-Ready-7c3aed)
-
-
-**Domepage** is a sovereign, self-hosted Markdown workspace with real-time collaboration. Your files stay on your disk as plain `.md` files — zero vendor lock-in.
-
-This repository hosts the official standalone binaries (Single Executable Applications), Docker Compose deployment file, and installation instructions.
+<h3 align="center">The Sovereign Collaborative Workspace Built on Plain Markdown Files</h3>
 
 <p align="center">
-  <img alt="Domepage Product Tour — Real-Time CRDT Collaboration, Command Palette, Dynamic Kanban & Git Time Machine" src="assets/demo/domepage_demo.gif" width="100%">
+  Real-time CRDT co-authoring, Mermaid-governed Kanban workflows, Knowledge Graph, Git Time Machine, and Native MCP Server —<br>
+  <strong>100% self-hosted in a single binary or Docker container. Zero external database. Zero vendor lock-in.</strong>
+</p>
+
+<p align="center">
+  <a href="https://github.com/domepage/releases/releases/latest"><img alt="Latest Release" src="https://img.shields.io/github/v/release/domepage/releases?color=2563eb&label=release"></a>
+  <img alt="Platforms" src="https://img.shields.io/badge/platform-Docker%20%7C%20Linux%20%7C%20Windows%20%7C%20macOS-0284c7">
+  <img alt="Storage" src="https://img.shields.io/badge/SSOT-Plain%20Markdown%20(.md)-111827">
+  <img alt="Dependencies" src="https://img.shields.io/badge/external%20DB-None%20(Zero--Config)-0d9488">
+  <img alt="MCP Server" src="https://img.shields.io/badge/AI-MCP%20%26%20GraphRAG%20Ready-7c3aed">
+  <img alt="Solo Edition" src="https://img.shields.io/badge/solo%20edition-Free%20Forever-059669">
+</p>
+
+<p align="center">
+  <a href="#quick-start-30-seconds">Quick Start</a> ·
+  <a href="#why-domepage">Why Domepage?</a> ·
+  <a href="#how-it-compares">Comparison</a> ·
+  <a href="#downloads-latest-release">Downloads</a> ·
+  <a href="#editions--licensing">Free Solo &amp; Licensing</a> ·
+  <a href="#documentation--user-guide">User Guide</a> ·
+  <a href="#ai--mcp-integration">MCP &amp; AI</a>
+</p>
+
+---
+
+<p align="center">
+  <img alt="Domepage 36-Second Product Tour — Real-Time CRDT Collaboration, Command Palette, Dynamic Kanban & Git Time Machine" src="assets/demo/domepage_demo.gif" width="100%">
 </p>
 
 <details>
-<summary><strong>View High-Resolution Static Screenshots (Light &amp; Dark Themes)</strong></summary>
+<summary><strong>📸 View High-Resolution Feature Screenshots (Light &amp; Dark Themes)</strong></summary>
 <br>
 
-| Real-Time Collaborative Editing (Light) | Dynamic Kanban from Flat `.md` Files (Dark) |
+| Real-Time CRDT Co-Authoring & Diagrams (Light) | Mermaid-Governed Kanban from Flat `.md` Files (Dark) |
 | :---: | :---: |
 | ![Collaborative Editing](docs/v2.0.0/en/images/collaboration_light_theme.png) | ![Dynamic Kanban Board](docs/v2.0.0/en/images/kanban_dark_theme.png) |
-| *Live multi-user cursors, embedded architecture diagrams & outline* | *Real-time Kanban views generated directly from local Markdown files* |
+| *Live multi-user cursors, callouts, embedded Mermaid diagrams & outline* | *Interactive Kanban boards aggregated directly from local `.md` files* |
+
+| Interactive Knowledge Graph (D3 Force-Directed) | Built-In Git Time Machine (Line-by-Line Diff) |
+| :---: | :---: |
+| ![Knowledge Graph](docs/v2.0.0/en/images/04_knowledge_graph.png) | ![Git Time Machine Diff](docs/v2.0.0/en/images/05_time_machine_diff.png) |
+| *Local & global relational graph with bidirectional backlinks* | *Visual `+`/`-` version comparison and 1-click rollback* |
 
 </details>
----
-
-## Download (Latest Version)
-
-| Platform | Architecture | Artifact |
-| :--- | :--- | :--- |
-| **Docker (GHCR)** | `linux/amd64` | [`ghcr.io/domepage/domepage:latest`](https://github.com/orgs/domepage/packages/container/package/domepage) · [docker-compose.yml](https://github.com/domepage/releases/releases/latest/download/docker-compose.yml) |
-| **Windows** | x64 | [domepage-win.exe](https://github.com/domepage/releases/releases/latest/download/domepage-win.exe) |
-| **Linux** | x64 | [domepage-linux](https://github.com/domepage/releases/releases/latest/download/domepage-linux) |
-| **macOS** | Intel (x64) | [domepage-macos](https://github.com/domepage/releases/releases/latest/download/domepage-macos) |
-
-* **Checksums (SHA-256):** [Latest release assets](https://github.com/domepage/releases/releases/latest/)
-* **All versions & changelogs:** [Releases page](https://github.com/domepage/releases/releases)
 
 ---
 
-## User Guide
-Read the complete [Domepage User Guide](./docs/v2.0.0/en/Readme_User_guide.md).
+## Quick Start (30 Seconds)
 
----
+### Docker (Recommended for Servers — Zero Configuration Required)
 
-## AI & Extensibility (MCP)
+Launch Domepage in a single command. No `.env` file, external Postgres, or Redis container needed:
 
-Domepage includes native AI integrations and extensibility features.  
-Read the full guide: [AI Integrations & Extensibility](./docs/v2.0.0/en/07_ai_integrations_and_extensibility.md).
-
----
-
-## Quick Start
-
-### Docker (Recommended for Servers — Zero-Config)
-
-**One-liner (`docker run`):**
 ```bash
 docker run -d --name domepage -p 4000:4000 \
   -v ./docs:/docs \
@@ -73,45 +69,124 @@ docker run -d --name domepage -p 4000:4000 \
   ghcr.io/domepage/domepage:latest
 ```
 
-**Or with Docker Compose:**
+Or deploy with **Docker Compose**:
+
 ```bash
 curl -fsSLO https://github.com/domepage/releases/releases/latest/download/docker-compose.yml
 docker compose up -d
 ```
 
-Then open your browser at `http://localhost:4000` to create your administrator account (no `.env` file required).
+Open **`http://localhost:4000`** to create your initial administrator account (`/setup`). Your Markdown files live directly as plain `.md` files inside `./docs` on your host disk.
 
-### Windows
-1. Download `domepage-win.exe` into a dedicated folder.
-2. Double-click the executable (or run `.\domepage-win.exe` from PowerShell).
-3. Open your browser at `http://localhost:4000` to complete the initial setup.
+<details>
+<summary><strong>🖥️ Standalone Single-Binary Quick Start (Linux · Windows · macOS — No Docker or Node.js Required)</strong></summary>
+<br>
 
-> **Note:** On first launch, Windows SmartScreen may display a warning for unsigned binaries. Click **More info** → **Run anyway**.
-
-### Linux
+#### Linux (x64)
 ```bash
-curl -LO https://github.com/domepage/releases/releases/latest/download/domepage-linux
+curl -fLO https://github.com/domepage/releases/releases/latest/download/domepage-linux
 chmod +x domepage-linux
 ./domepage-linux
 ```
 
-### macOS
+#### Windows (x64)
+1. Download [`domepage-win.exe`](https://github.com/domepage/releases/releases/latest/download/domepage-win.exe) into a dedicated folder.
+2. Double-click `domepage-win.exe` (or run `.\domepage-win.exe` in PowerShell).
+3. Open `http://localhost:4000` to complete the initial setup.
+   *(If Windows SmartScreen warns about a new standalone binary on first launch, click **More info** → **Run anyway**).*
+
+#### macOS (x64)
 ```bash
-curl -LO https://github.com/domepage/releases/releases/latest/download/domepage-macos
+curl -fLO https://github.com/domepage/releases/releases/latest/download/domepage-macos
 chmod +x domepage-macos
 xattr -d com.apple.quarantine domepage-macos
 ./domepage-macos
 ```
 
-## Custom Configuration (Before First Launch)
+#### Custom Port or Storage Paths (`--init`)
+To customize the listening port (default `4000`), SSL/TLS settings, or storage folders before first launch:
+```bash
+./domepage-linux --init   # Generates a clean config.json template and exits
+```
+Edit `config.json`, then start Domepage normally.
 
-If you want to customize the default port (`4000`) or storage paths before starting Domepage for the very first time:
+</details>
 
-1. Open a terminal in the folder containing your Domepage binary.
-2. Run the binary with the `--init` flag.
-   This generates a template `config.json` file in the current directory and exits immediately — without starting the server or creating any orphan folders.
-3. Edit `config.json` in your preferred editor (for example, change the port from `4000` to `8080`).
-4. Launch Domepage normally: your custom settings will be applied automatically.
+---
 
-## Support & Feedback
-Found a bug or have a feature request? Open an issue in the Issues tab.
+## Why Domepage?
+
+Most organizations are forced to choose between **cloud-hosted team wikis** that trap knowledge inside proprietary databases and **desktop Markdown editors** that non-technical teams struggle to adopt collaboratively. **Domepage bridges both worlds:**
+
+- 🗂️ **Filesystem-as-a-Database (Zero Lock-In)** — Every page and ticket is a standard `.md` file on your disk. Edit from the web UI, your favorite IDE, Git workflows, or automation scripts: bidirectional file watching keeps everything synchronized in real time.
+- ⚡ **Conflict-Free Real-Time Collaboration (CRDT) & Read/Edit Lazy Mode** — Co-author documents simultaneously with live presence cursors, inline & sidebar comment threads, `@mentions`, and instant auto-save.
+- 📋 **Agile Workflows, Kanban, Reports & Gantt** — Define state machines visually with standard **Mermaid `stateDiagram-v2`** diagrams. Automatically aggregate `.md` tickets into interactive **Kanban boards**, **Property Reports**, **Calendar/Gantt timelines**, and distributed **`@user` task lists**.
+- 🕰️ **Built-In Git Time Machine** — Every workflow transition and milestone creates an immutable Git audit commit. Compare revisions line-by-line in the visual **Diff Viewer** and restore any version in one click.
+- 🕸️ **Instant Command Palette (`⌘K`) & Knowledge Graph** — Sub-millisecond SQLite FTS5 full-text search, keyboard-first actions, automatic backlinks, broken-link detection, and interactive D3 force-directed graph visualization.
+- 🤖 **Sovereign AI Copilot & Native MCP Server** — Built-in **Model Context Protocol (MCP)** server so Claude Desktop, Cursor, Windsurf, GitHub Copilot, or Antigravity can search, read, author, and transition documents within strict RBAC boundaries — plus local/BYO-LLM GraphRAG, 160+ OpenAPI REST endpoints (`/api/docs`), and HMAC-signed Webhooks.
+- 🔒 **Enterprise Governance & Offline Privacy** — Public and private workspaces, granular custom RBAC roles, Personal Access Tokens (`dmp_pat_*`), built-in HTTPS/TLS, and **zero outbound telemetry**.
+
+---
+
+## How It Compares
+
+| Capability | Cloud-Hosted Team Wikis | Desktop Markdown Editors | **Domepage** |
+| :--- | :--- | :--- | :--- |
+| **Source of Truth** | Proprietary database / cloud lock-in | Local `.md` files per workstation | **Plain `.md` files on your server or disk** |
+| **Real-Time Co-Authoring** | Yes (cloud-hosted) | Single-user or external sync add-ons | **Native multi-user WebSocket CRDT** |
+| **Business Team UX** | Friendly WYSIWYG web UI | Technical curve for non-developers | **Clean WYSIWYG + Slash `/` blocks + 4 languages (EN/FR/DE/ES)** |
+| **Workflows, Kanban & Gantt** | Separate issue tracker or proprietary DB | Third-party community plugins | **Native Mermaid state machines, Kanban, Gantt & Git audit** |
+| **Version History** | Opaque internal snapshots | Manual Git CLI | **Visual Git Time Machine with `+`/`-` Diff Viewer** |
+| **AI Agents & Automation** | Cloud vendor AI | Local files / external plugins | **Native MCP Server + RBAC-scoped GraphRAG + OpenAPI** |
+| **Self-Hosted Footprint** | Heavy multi-service stack or SaaS-only | Desktop install per user | **1 binary or 1 non-root Docker container (0 external DB)** |
+
+---
+
+## Downloads (Latest Release)
+
+| Platform | Architecture | Artifact | Checksum |
+| :--- | :--- | :--- | :--- |
+| **Docker (GHCR)** | `linux/amd64` | [`ghcr.io/domepage/domepage:latest`](https://github.com/orgs/domepage/packages/container/package/domepage) · [`docker-compose.yml`](https://github.com/domepage/releases/releases/latest/download/docker-compose.yml) | [`.sha256`](https://github.com/domepage/releases/releases/latest/download/docker-compose.yml.sha256) |
+| **Linux (Standalone SEA)** | `x64` | [`domepage-linux`](https://github.com/domepage/releases/releases/latest/download/domepage-linux) | [`.sha256`](https://github.com/domepage/releases/releases/latest/download/domepage-linux.sha256) |
+| **Windows (Standalone SEA)** | `x64` | [`domepage-win.exe`](https://github.com/domepage/releases/releases/latest/download/domepage-win.exe) | [`.sha256`](https://github.com/domepage/releases/releases/latest/download/domepage-win.exe.sha256) |
+| **macOS (Standalone SEA)** | `Intel (x64)` | [`domepage-macos`](https://github.com/domepage/releases/releases/latest/download/domepage-macos) | [`.sha256`](https://github.com/domepage/releases/releases/latest/download/domepage-macos.sha256) |
+
+- **Verify binary integrity (Linux / macOS):** `sha256sum -c domepage-linux.sha256`
+- **Changelogs & all releases:** [Releases page](https://github.com/domepage/releases/releases)
+
+---
+
+## Editions & Licensing
+
+- **Solo Edition — Free Forever (1 Active User):** Enjoy **100% of Domepage features with no page limit, no workspace limit, no time limit, and no registration required**. Ideal for personal knowledge bases, solo founders, consultants, and local AI-assisted documentation.
+- **Team & Enterprise Editions (2+ Collaborators):** Includes a built-in evaluation grace period when adding team members, followed by offline cryptographically signed license keys (Ed25519 — **100% air-gap compatible, zero phone-home telemetry**). Even if a team license expires, your workspace gracefully enters read-only mode and every single `.md` file remains untouched in plain text on your disk.
+
+---
+
+## Documentation & User Guide
+
+Explore the complete [Domepage User Guide](./docs/v2.0.0/en/Readme_User_guide.md):
+
+1. [Why Choose Domepage? — Architecture & Core Pillars](./docs/v2.0.0/en/00_why_domepage.md)
+2. [Getting Started, Navigation, Command Palette (`⌘K`) & Tabs](./docs/v2.0.0/en/01_getting_started.md)
+3. [Rich Editing, Slash Menu (`/`), Tables, Mermaid & KaTeX](./docs/v2.0.0/en/02_editing_and_formatting.md)
+4. [Structured Properties, Mermaid Workflows, Kanban & Calendar/Gantt](./docs/v2.0.0/en/03_metadata_and_reports.md)
+5. [Bidirectional Backlinks & Interactive Knowledge Graph](./docs/v2.0.0/en/04_links_and_knowledge_graph.md)
+6. [Real-Time CRDT Collaboration, Comments & Git Time Machine](./docs/v2.0.0/en/05_collaboration_and_history.md)
+7. [Administration, Private Workspaces, Custom RBAC & Licensing](./docs/v2.0.0/en/06_administration_and_permissions.md)
+8. [AI Copilot, Native MCP Server, REST OpenAPI, Webhooks & Add-ons](./docs/v2.0.0/en/07_ai_integrations_and_extensibility.md)
+
+---
+
+## AI & MCP Integration
+
+Domepage natively exposes a **Model Context Protocol (MCP)** endpoint authenticated via revocable Personal Access Tokens (`dmp_pat_*`), allowing AI assistants (**Claude Desktop**, **Cursor**, **Windsurf**, **VS Code Copilot**, **Antigravity**) to search, read, write, comment, create sequential tickets, and execute validated Mermaid workflow transitions while strictly enforcing each user's RBAC permissions.
+
+See [Chapter 7 — AI Integrations & Extensibility](./docs/v2.0.0/en/07_ai_integrations_and_extensibility.md) for ready-to-paste client configurations.
+
+---
+
+## Support, Feedback & Security
+
+- **Bug Reports & Feature Requests:** Open an issue in the [Issues tab](https://github.com/domepage/releases/issues/new/choose).
+- **Security Advisories:** Please review [SECURITY.md](./SECURITY.md) for responsible disclosure instructions.

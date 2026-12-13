@@ -61,7 +61,7 @@ Built for demanding environments, On-Premise or in private cloud:
 
 ## Reference Comparison Table
 
-| Key Criteria | Proprietary Cloud Wikis (Confluence, Notion) | Local Editors (Obsidian, VS Code) | Domepage |
+| Key Criteria | Cloud-Hosted Team Wikis | Desktop Markdown Editors | Domepage |
 | --- | --- | --- | --- |
 | **Data sovereignty** | Third-party cloud hosting, captive internal format | Local files isolated on each workstation | `.md` **files on your infrastructure, complete control** |
 | **Real-time collaboration** | Co-authoring tied to costly cloud licenses | Not designed for multi-user web co-authoring | **Instant, conflict-free web CRDT co-authoring** |

@@ -1,0 +1,23 @@
+name: "🏢 Team / Enterprise Licensing & Deployment"
+description: "Questions regarding multi-user team licenses (2+ users) or on-premise enterprise rollouts"
+title: "[Licensing / Enterprise]: "
+labels: ["question"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Note:** The **Solo Edition (1 active user)** is free forever with unlimited pages and requires no license key. For multi-user team or enterprise licensing inquiries, please share non-sensitive details below (do not post private secrets in public issues).
+  - type: input
+    id: team_size
+    attributes:
+      label: Estimated Active Collaborators
+      placeholder: "e.g. 10 users, 35 users, 100+ users"
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Deployment Environment & Questions
+      placeholder: "Docker / Linux / Windows On-Premise, air-gapped requirements, contact preference..."
+    validations:
+      required: true
