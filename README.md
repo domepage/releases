@@ -158,8 +158,11 @@ Most organizations are forced to choose between **cloud-hosted team wikis** that
 
 ## Editions & Licensing
 
-- **Solo Edition (Free Forever, 1 Active User):** Full access to Domepage features with no page limit, no workspace limit, no time limit, and no registration required. Ideal for personal knowledge bases, solo founders, consultants, and local AI-assisted documentation.
-- **Team & Enterprise Editions (2+ Collaborators):** Includes a built-in evaluation grace period when adding team members, followed by offline cryptographically signed license keys (Ed25519, **100% air-gap compatible, zero phone-home telemetry**). Even if a team license expires, your workspace gracefully enters read-only mode and every `.md` file remains untouched in plain text on your disk.
+Domepage is distributed as proprietary, self-hosted software with **zero telemetry or phone-home**:
+
+- **Solo Edition (Free Forever, 1 Active User):** Full access to Domepage features with no page limit, no storage limit, no workspace limit, and no registration required. Ideal for personal knowledge bases, solo founders, consultants, and local AI-assisted documentation.
+- **Small Teams & Families (Generous Free Tier, up to 3–4 Users):** Multi-user workspaces stay free within the built-in free tier (for example, up to **4 users + 1,000 pages** or **3 users + 5,000 pages** at zero cost).
+- **Growing Teams & Enterprise:** Includes an automatic 14-day evaluation grace period if you grow beyond the free tier, followed by **offline signed license keys (100% air-gap compatible, zero phone-home)**. Even if a paid license ever expires, your workspace gracefully switches to read-only mode and every `.md` file remains untouched in plain text on your disk.
 
 ---
 
